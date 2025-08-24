@@ -1,0 +1,222 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    font-family: 'poppins',sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.navbar-list{
+    display: flex;
+    column-gap: 20px;
+  
+}
+.navbar-list a{
+    text-decoration: none;
+    color: black;
+}
+.navbar-list a:hover{
+    text-decoration: underline;
+    color: blue;
+}
+.menu{
+    display: none;
+}
+.side-menu{
+    background-color:#1D232C;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -60%;
+    padding: 20px;
+    color: white;
+   
+    transition: 1s;
+}
+.side-menubarlink{
+    margin-top: 30px;
+}
+.side-menubarlink a{
+    text-decoration: none;
+    color: white;
+}
+.style{
+    text-align: right;
+}
+.header{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+.header-button{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.service{
+    padding: 20px;
+}
+.container-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.container-2{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.container-2 div{
+    border-radius: 5px;
+    background-color: #F2F4F7;
+    padding: 10px;
+
+}
+.new-arrivals,.most-wanted{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.new-arrivals-container,.most-wanted-container{
+    position: relative;
+    flex-basis: 20%;
+    padding: 10px;
+}
+.new-arrivals button{
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: 10px;
+    color: #1D232C;
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    border-radius: 10px;
+    border: none;
+}
+.most-wanted  button{
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: 10px;
+    color: #1D232C;
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    border-radius: 10px;
+    border: none;
+}
+.news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+.news input{
+    padding: 11px;
+    width: 80vw;
+    margin-bottom: 10px;
+    border: solid black 3px;
+}
+.news button{
+    margin-top: 10px;
+    color: #F2F4F7;
+    background-color: #1D232C;
+    border-radius: 10px;
+    padding: 10px;
+}
+.footer{
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #1D232C;
+    color: #F2F4F7;
+}
+.product-section{
+    margin-top: 20px;
+}
+.product-search{
+    width: 80%;
+    border: solid black 2px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin:auto
+}
+.product-search input{
+    border: none;
+    background-color: transparent;
+    width: 100%;
+}
+.product-search input:focus{
+   outline: none;
+}
+.products{
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.product-box{
+    text-align: center;
+    flex-basis: 20%;
+}
+.product-box img{
+    border-radius: 10px;
+}
+.contactpage{
+    background-color: #1D232C;
+    padding: 20px;
+    margin: 30px;
+    margin-left: 300px;
+    padding-left: 50px;
+    width: 40%;
+    color: white;
+}
+.contactitems input{
+    width: 40vw;
+    height: 20px;
+}
+ .Submit{
+    background-color: blue;
+    color: white;
+    border: solid black 2px;
+}
+.contactitems .message{
+    height: 40px;
+}
+@media screen and (max-width:700px){
+    .menu{
+        display: block;
+    }
+    .navbar-list{
+        display: none;
+    }
+    .header-image{
+        display:none;
+    }
+    .container-1{
+        display: none;
+    }
+    .container-2{
+        flex-direction: column;
+    }
+}
